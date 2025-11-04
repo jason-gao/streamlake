@@ -1,0 +1,55 @@
+{
+  "name": "realtime-data-lakehouse-demo",
+  "version": "1.0.0",
+  "description": "实时数据湖仓一体架构Demo - 基于TypeScript/Node.js技术栈",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "start": "node dist/index.js",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write src/**/*.ts",
+    "docker:build": "docker build -t data-lakehouse-demo .",
+    "docker:run": "docker-compose up -d",
+    "docker:stop": "docker-compose down"
+  },
+  "keywords": [
+    "realtime",
+    "data-pipeline",
+    "lakehouse",
+    "typescript",
+    "nodejs"
+  ],
+  "author": "Crystal",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "redis": "^4.6.10",
+    "winston": "^3.11.0",
+    "node-cron": "^3.0.3",
+    "ws": "^8.14.2",
+    "axios": "^1.6.0",
+    "elasticsearch": "^16.7.3",
+    "helmet": "^7.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.9.0",
+    "@types/pg": "^8.10.7",
+    "@types/ws": "^8.5.8",
+    "@types/cors": "^2.8.17",
+    "@types/jest": "^29.5.7",
+    "typescript": "^5.2.2",
+    "ts-node-dev": "^2.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "eslint": "^8.53.0",
+    "@typescript-eslint/eslint-plugin": "^6.11.0",
+    "@typescript-eslint/parser": "^6.11.0",
+    "prettier": "^3.0.3"
+  }
+}
